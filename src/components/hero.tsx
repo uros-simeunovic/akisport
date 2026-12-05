@@ -55,12 +55,16 @@ export function Hero() {
             Izrada sportske odeće · Srbija
           </p>
 
-          <h1 className="display text-[clamp(3.5rem,11vw,8.5rem)] text-foreground">
+          <h1 className="display text-[clamp(3.25rem,8vw,6rem)] text-foreground">
             Od skice
             <br />
             do dresa.
             <br />
-            <span className="text-accent">Mi to radimo sami.</span>
+            <span className="text-accent">
+              Mi to radimo
+              <br />
+              sami.
+            </span>
           </h1>
 
           <p className="mt-8 max-w-[52ch] text-base leading-relaxed text-foreground/75 md:text-lg">

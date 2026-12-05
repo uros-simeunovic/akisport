@@ -4,6 +4,7 @@ const steps = [
   {
     title: "Dizajn i dogovor",
     text: "Pošaljete logo, boje, imena i brojeve. Mi pripremimo vizuelni predlog dresa, a vi ga potvrdite pre nego što krene izrada.",
+    link: { href: "#dizajn", label: "Složi svoj dres" },
   },
   {
     title: "Izbor materijala",

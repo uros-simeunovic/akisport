@@ -1,0 +1,46 @@
+[
+  {
+    "id": "fk-osecina",
+    "label": "FK Osečina",
+    "texture": "/dres-3d/dizajni/fk-osecina.webp",
+    "texture2k": "/dres-3d/dizajni/fk-osecina-2k.webp",
+    "mask": "/dres-3d/dizajni/fk-osecina-maska.png",
+    "thumb": "/dres-3d/dizajni/fk-osecina-3d.webp",
+    "primary": "#ffffff",
+    "secondary": "#1b2340",
+    "baseLum": 1.0
+  },
+  {
+    "id": "gucevo",
+    "label": "FK Gučevo",
+    "texture": "/dres-3d/dizajni/gucevo.webp",
+    "texture2k": "/dres-3d/dizajni/gucevo-2k.webp",
+    "mask": "/dres-3d/dizajni/gucevo-maska.png",
+    "thumb": "/dres-3d/dizajni/gucevo-3d.webp",
+    "primary": "#7dabdb",
+    "secondary": "#ffffff",
+    "baseLum": 0.386
+  },
+  {
+    "id": "saobracajni-sivi",
+    "label": "Saobraćajni fakultet (sivi)",
+    "texture": "/dres-3d/dizajni/saobracajni-sivi.webp",
+    "texture2k": "/dres-3d/dizajni/saobracajni-sivi-2k.webp",
+    "mask": "/dres-3d/dizajni/saobracajni-sivi-maska.png",
+    "thumb": "/dres-3d/dizajni/saobracajni-sivi-3d.webp",
+    "primary": "#8e969c",
+    "secondary": "#000000",
+    "baseLum": 0.2996
+  },
+  {
+    "id": "saobracajni",
+    "label": "Saobraćajni fakultet",
+    "texture": "/dres-3d/dizajni/saobracajni.webp",
+    "texture2k": "/dres-3d/dizajni/saobracajni-2k.webp",
+    "mask": "/dres-3d/dizajni/saobracajni-maska.png",
+    "thumb": "/dres-3d/dizajni/saobracajni-3d.webp",
+    "primary": "#f5dc1e",
+    "secondary": "#000000",
+    "baseLum": 0.7069
+  }
+]
