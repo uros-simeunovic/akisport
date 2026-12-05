@@ -171,7 +171,7 @@ export function JerseyConfigurator() {
                   </Suspense>
                 </div>
               ) : (
-                /* Tap flips the jersey, a horizontal swipe flips it too */
+                /* Fallback when 3D is not available. Tap or a horizontal swipe flips the jersey */
                 <div
                   className="relative h-full cursor-pointer touch-pan-y select-none"
                   onPointerDown={(e) => (dragX.current = e.clientX)}
@@ -193,24 +193,6 @@ export function JerseyConfigurator() {
                   )}
                 </div>
               )}
-              <div className="absolute right-3 top-3 flex" role="group" aria-label="Vrsta prikaza">
-                {(["3d", "foto"] as const).map((m) => (
-                  <button
-                    key={m}
-                    type="button"
-                    onClick={() => setMode(m)}
-                    aria-pressed={mode === m}
-                    className={cn(
-                      "h-8 border px-3 text-xs font-medium uppercase tracking-wide transition-colors",
-                      mode === m
-                        ? "border-accent bg-accent text-accent-foreground"
-                        : "border-border bg-deep/70 text-foreground/65 hover:text-foreground",
-                    )}
-                  >
-                    {m === "3d" ? "3D" : "Foto"}
-                  </button>
-                ))}
-              </div>
             </div>
             <div className="mt-3 flex items-center justify-between gap-4">
               <div className="flex gap-2" role="group" aria-label="Strana dresa">
